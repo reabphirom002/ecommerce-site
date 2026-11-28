@@ -20,6 +20,11 @@
 
 The system features dynamic cart management with real-time AJAX interactions, full bilingual support (**Khmer & English**), database-driven user sessions, and a realistic QR-code payment simulation checkout workflow.
 
+<!-- 📸 PROJECT SCREENSHOT SHOWCASE -->
+<p align="center">
+  <img src="assets/banner.jpg" alt="PHIROM LUXE Banner" width="100%" style="border-radius: 8px;" />
+</p>
+
 ---
 
 ## ✨ Key Features
