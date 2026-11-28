@@ -1,0 +1,133 @@
+/* --- LUXE DARK THEME --- */
+
+/* 1. Global & Font Settings */
+:root {
+    --accent-color: #00f5c4; /* Vibrant Teal/Mint */
+    --dark-bg: #1a1a1a;
+    --card-bg: #242424;
+    --text-light: #e0e0e0;
+    --text-muted: #888;
+}
+
+body {
+    font-family: 'Kantumruy Pro', sans-serif;
+    background-color: var(--dark-bg);
+    color: var(--text-light);
+}
+
+.accent-color {
+    color: var(--accent-color);
+}
+
+/* 2. Buttons */
+.btn-accent {
+    background-color: var(--accent-color);
+    color: #000;
+    font-weight: bold;
+    border: none;
+    transition: all 0.2s ease;
+}
+.btn-accent:hover {
+    background-color: #fff;
+    color: #000;
+    transform: scale(1.05);
+}
+
+/* 3. Hero Section */
+.hero-banner-new {
+    /* Styles for the new hero section in the header */
+}
+
+/* 4. Product Card - Interactive Luxe Design */
+.product-card-luxe {
+    background-color: var(--card-bg);
+    border: 1px solid #333;
+    border-radius: 15px;
+    overflow: hidden; /* Crucial for hover effect */
+    position: relative; /* Crucial for positioning child elements */
+    transition: all 0.3s ease;
+}
+
+.product-card-luxe .card-img-container {
+    height: 300px;
+    overflow: hidden;
+}
+
+.product-card-luxe .card-img-top {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.product-card-luxe:hover .card-img-top {
+    transform: scale(1.1);
+}
+
+.product-card-luxe .card-body {
+    padding: 1.25rem;
+    text-align: center;
+}
+
+.product-card-luxe .card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.product-card-luxe .card-text {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--accent-color);
+}
+
+/* 5. Card Hover Action (Button slides up) */
+.card-action {
+    position: absolute;
+    bottom: -100px; /* Hide button initially */
+    left: 0;
+    width: 100%;
+    padding: 1rem;
+    text-align: center;
+    transition: bottom 0.3s ease-in-out;
+}
+
+.product-card-luxe:hover .card-action {
+    bottom: 0; /* Show button on hover */
+}
+
+.card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.product-card-luxe:hover .card-overlay {
+    opacity: 1; /* Show overlay on hover */
+}
+
+/* --- Keep Login/Register CSS for compatibility --- */
+.bg-image-login, .bg-image-register {
+    background-size: cover;
+    background-position: center;
+}
+.bg-image-login { background-image: url('https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1'); }
+.bg-image-register { background-image: url('https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1'); }
+.form-container { width: 100%; max-width: 400px; padding: 2rem; }
+
+/* --- Styles for Product Details Page --- */
+
+.product-image-container {
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.product-image-container img {
+    width: 100%;
+    height: auto;
+}

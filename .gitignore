@@ -1,0 +1,11 @@
+# Ignore operating system files
+Thumbs.db
+ehthumbs.db
+.DS_Store
+
+# Ignore IDE configurations
+.vscode/
+.idea/
+
+# Ignore custom error logs
+*.log
